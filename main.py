@@ -314,9 +314,11 @@ if __name__ == "__main__":
             unsupervised_loader = data_loader.UBFCPHYSLoader.UBFCPHYSLoader
         elif config.UNSUPERVISED.DATA.DATASET == "iBVP":
             unsupervised_loader = data_loader.iBVPLoader.iBVPLoader
+        elif config.UNSUPERVISED.DATA.DATASET == "PhysDriveRGB":
+            unsupervised_loader = data_loader.PhysDriveRGBLoader.PhysDriveRGBLoader
         else:
             raise ValueError("Unsupported dataset! Currently supporting UBFC-rPPG, PURE, MMPD, \
-                             SCAMPS, BP4D+, UBFC-PHYS and iBVP.")
+                             SCAMPS, BP4D+, UBFC-PHYS, iBVP and PhysDriveRGB.")
         
         unsupervised_data = unsupervised_loader(
             name="unsupervised",
