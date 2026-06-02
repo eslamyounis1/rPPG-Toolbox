@@ -8,8 +8,8 @@ UNSUPERVISED:
     DATASET: PhysDriveRGB
     DO_PREPROCESS: False               # if first time, should be true
     DATA_FORMAT: NDHWC
-    DATA_PATH: "/scratch1/eyounis/data/physdrive/PhysDrive(Publication)"       # Raw dataset path, need to be updated if your extraction path differs
-    CACHED_PATH: "/scratch1/eyounis/data/physdrive_rgb_unsupervised_processed" # Processed dataset save path
+    DATA_PATH: "/path/to/PhysDrive"       # Raw dataset path, need to be updated if your extraction path differs
+    CACHED_PATH: "/path/to/physdrive_rgb_unsupervised_processed" # Processed dataset save path, need to be updated
     EXP_DATA_NAME: ""
     BEGIN: 0.0
     END: 1.0
@@ -21,7 +21,7 @@ UNSUPERVISED:
       CHUNK_LENGTH: 180
       CROP_FACE:
         DO_CROP_FACE: True
-        BACKEND: 'HC'    # HC for Haar Cascade, Y5F for YOLO5Face
+        BACKEND: 'Y5F'    # HC for Haar Cascade, Y5F for YOLO5Face
         USE_LARGE_FACE_BOX: True
         LARGE_BOX_COEF: 1.5
         DETECTION:
